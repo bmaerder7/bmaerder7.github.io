@@ -66,6 +66,7 @@ nav {
 
 .nav-links a:hover {
     color: var(--accent);
+    transform: translateY(-2px);
 }
 
 /* Main Layout */
@@ -417,6 +418,7 @@ footer {
 
 .project-navigation a:hover {
     color: var(--accent);
+    transform: translateY(-2px);
 }
 
 /* Responsive Project Pages */
