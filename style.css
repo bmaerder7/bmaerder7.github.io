@@ -1,12 +1,13 @@
 
 /* Global Variables */
 :root {
-    --background: #F0EAD6;
-    --surface: #F2F5EC;
-    --accent: #D0F0C0;
-    --text: #070D0D;
-    --muted: #3A3A3A;
-    --border: #2F3122;
+    --background: #f7f5ef;
+    --surface: #eeebe3;
+    --accent: #6f8f72;
+    --accent-hover: #5f7d63;
+    --text: #2f352d;
+    --muted: #6f756b;
+    --border: #d8d2c4;
 }
 
 /* Global Styling */
