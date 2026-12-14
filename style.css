@@ -201,6 +201,12 @@ footer {
 
     .nav-links a {
         font-size: 12px;
+        color: var(--muted);
+    }
+
+    .nav-links a:hover {
+        color: var(--accent);
+        transform: translateY(-2px);
     }
 
     main {
