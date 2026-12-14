@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Calend-R | Brooks Maerder</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- Navigation -->
+        <nav>
+            <a class="logo" href="index.html">BM.</a>
+
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="index.html#code-review">Code Review</a>
+                <a href="index.html#artifacts">Artifacts</a>
+                <a href="https://github.com/bmaerder7">GitHub</a>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- Project Introduction -->
+            <header class="project-hero">
+                <a class="back-link" href="index.html#artifacts">
+                    &#8592; Back to Portfolio
+                </a>
+
+                <p class="subtitle">01 / Software Design and Engineering</p>
+                <h1>Calend-R</h1>
+
+                <p class="project-description">
+                    An Android application designed for creating, managing,
+                    and tracking weekly events through an intuitive
+                    calendar interface.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Java</span>
+                    <span>XML</span>
+                    <span>Android Studio</span>
+                    <span>Gradle</span>
+                    <span>UI/UX Design</span>
+                </div>
+
+                <div class="project-actions">
+                    <a class="button"
+                        href="https://github.com/bmaerder7/Calend-R/tree/main/original"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Original Source
+                    </a>
+
+                    <a class="button"
+                        href="https://github.com/bmaerder7/Calend-R/tree/main/enhanced"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Enhanced Source
+                    </a>
+                </div>
+            </header>
+
+            <!-- Quantifiable Improvements -->
+            <section>
+                <h2>Enhancement Overview</h2>
+
+                <div class="metric-grid">
+                    <div class="metric-card">
+                        <h3>~90%</h3>
+                        <p>Reduction in calendar generation code</p>
+                    </div>
+
+                    <div class="metric-card">
+                        <h3>500+</h3>
+                        <p>Original lines of static XML</p>
+                    </div>
+
+                    <div class="metric-card">
+                        <h3>~50</h3>
+                        <p>Lines of dynamic Java code</p>
+                    </div>
+                </div>
+
+                <div class="enhancement-list">
+                    <h3>UI/UX Redesign</h3>
+                    <p>
+                        Established a cohesive visual identity through a
+                        custom color palette, typography, application logo,
+                        and consistent icon styling.
+                    </p>
+
+                    <h3>Dynamic Calendar Generation</h3>
+                    <p>
+                        Replaced individually defined XML calendar cells
+                        with a Java method that dynamically generates
+                        calendar time blocks using nested loops and
+                        unique tags.
+                    </p>
+
+                    <h3>Code Quality and Validation</h3>
+                    <p>
+                        Reduced code redundancy, improved maintainability,
+                        expanded input validation, and introduced more
+                        consistent code documentation.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Visual Comparisons -->
+            <section>
+                <h2>Before and After</h2>
+
+                <!-- Login Comparison -->
+                <div class="comparison-group">
+                    <h3>Login Interface</h3>
+
+                    <p>
+                        The enhanced login interface introduces custom
+                        typography, a calendar logo, a cohesive green
+                        color palette, and improved element spacing.
+                    </p>
+
+                    <div class="comparison-grid">
+                        <figure class="comparison-card">
+                            <figcaption>Original</figcaption>
+
+                            <img
+                                src="assets/calendr/original-login.png"
+                                alt="Original Calend-R login interface"
+                                loading="lazy">
+                        </figure>
+
+                        <figure class="comparison-card">
+                            <figcaption>Enhanced</figcaption>
+
+                            <img
+                                src="assets/calendr/enhanced-login.png"
+                                alt="Enhanced Calend-R login interface"
+                                loading="lazy">
+                        </figure>
+                    </div>
+                </div>
+
+                <!-- Calendar Comparison -->
+                <div class="comparison-group">
+                    <h3>Calendar Interface</h3>
+
+                    <p>
+                        The enhanced calendar features a consistent
+                        visual identity, updated grid styling, improved
+                        navigation icon alignment, and dynamically
+                        generated calendar cells.
+                    </p>
+
+                    <div class="comparison-grid">
+                        <figure class="comparison-card">
+                            <figcaption>Original</figcaption>
+
+                            <img
+                                src="assets/calendr/original-home.png"
+                                alt="Original Calend-R calendar interface"
+                                loading="lazy">
+                        </figure>
+
+                        <figure class="comparison-card">
+                            <figcaption>Enhanced</figcaption>
+
+                            <img
+                                src="assets/calendr/enhanced-home.png"
+                                alt="Enhanced Calend-R calendar interface"
+                                loading="lazy">
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enhancement Narrative -->
+            <section class="narrative">
+                <h2>Enhancement Narrative</h2>
+
+                <p>
+                    The artifact for the first enhancement is an app for tracking weekly events on Android devices. It was initially created about a year ago when I took CS360 and delivered the final project. I selected this item because it is my best display of full stack development of an application as well as UI design.
+                </p>
+
+                <p>
+                    I was able to enhance the visual aspect of the UI greatly by creating and applying an appealing cohesive color palette, a stylized font and an app logo to go with it. I was able to clean up the main page and center all of the Icons and align them with the style and color chosen.
+                </p>
+
+                <p>
+                    One of the major adjustments I made to the code was to reduce the redundancies in my calendar grid view. I previously used individual cells tagged with day and time to identify them as I had not thought of a better way to do this at the time. Now looking back I was able to recognize this was not very efficient and created an unnecessarily lengthy amount of xml on my main page. It took some research and a lot of debugging, but i was able to create a function in the main activity’s .java file (named createCalendarGrid()) that looped through the created grid, adding named tags based on which outer loop iteration(time slots) and which inner loop iteration(which day) the function was currently executing. This allowed the grid to be dynamically loaded using this function rather than individually craft each cell in xml as I had done originally. Some other minor tweaks were made here and there such as more complete input validation and consistent comments.
+                </p>
+
+                <p>
+                    I believe that I met the course outcomes I planned to meet fairly well. I did not get to accomplish everything I wanted to as I believe I was a bit ambitious with all that I mentioned given the one week time frame. However, I feel that I tackled the two biggest enhancements that I wanted to, with some small minor enhancements as well. Reducing the redundancies in code proved a harder challenge than I thought, bringing up lots of failed builds and troubleshooting/debugging as a result. Once that was finished I really wanted to focus on enhancing the UI as I want to pursue a career in UI/UX development, and I believe I accomplished this very well given the time frame.
+                </p>
+
+                <p>
+                    One thing I learned while improving this artifact is how important it is to just review your old code and get the sense of what you were doing. As I mentioned before I had created this project about a year ago and at first glance re-opening the source code I felt completely lost. I had learned so much from other courses over previous terms that it took a while to get the hang of Android Studio again as well as understand the flow of logic that I had established some time ago. Most of the challenges I faced were a result of this. When I attempted the reduction in code I ran into errors in builds that referenced files I had completely forgotten existed such as xml files declaring drawables, strings, colors, and vectors. It took me some time to remember all of what I was doing in my original creation, but it felt great being able to reduce that 500 lines of xml with about 50 lines of java code once I had finally figured it all out.
+                </p>
+            </section>
+
+            <!-- Project Navigation -->
+            <section class="project-navigation">
+                <a href="index.html#artifacts">
+                    &#8592; Back to All Artifacts
+                </a>
+
+                <a href="investment.html">
+                    Next: Banking Investment Calculator &#8594;
+                </a>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Brooks Maerder | Computer Science Portfolio</p>
+            <a href="https://github.com/bmaerder7">GitHub</a>
+        </footer>
+
+    </body>
+</html>
