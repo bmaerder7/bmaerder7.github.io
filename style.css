@@ -1,12 +1,12 @@
 
 /* Global Variables */
 :root {
-    --background: #0b1120;
-    --surface: #151e2e;
-    --accent: #60a5fa;
-    --text: #f1f5f9;
-    --muted: #94a3b8;
-    --border: #263348;
+    --background: #FFFDD0;
+    --surface: #F2F5EC;
+    --accent: #D0F0C0;
+    --text: #070D0D;
+    --muted: #3A3A3A;
+    --border: #2F3122;
 }
 
 /* Global Styling */
@@ -24,7 +24,7 @@ html {
 body {
     background: var(--background);
     color: var(--text);
-    font-family: "Segoe UI", Arial, sans-serif;
+    font-family: "Times New Roman", Times, serif;
     line-height: 1.8;
 }
 
