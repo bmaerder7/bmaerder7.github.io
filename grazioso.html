@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Grazioso Salvare | Brooks Maerder</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- Navigation -->
+        <nav>
+            <a class="logo" href="index.html">BM.</a>
+
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="index.html#code-review">Code Review</a>
+                <a href="index.html#artifacts">Artifacts</a>
+                <a href="https://github.com/bmaerder7">GitHub</a>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- Project Introduction -->
+            <header class="project-hero">
+                <a class="back-link" href="index.html#artifacts">
+                    &#8592; Back to Portfolio
+                </a>
+
+                <p class="subtitle">03 / Databases</p>
+                <h1>Grazioso Salvare</h1>
+
+                <p class="project-description">
+                    A database-driven web dashboard designed to identify
+                    animals suitable for search and rescue training
+                    through interactive data visualization, rescue-category
+                    filtering, and geospatial database queries.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>MongoDB</span>
+                    <span>GeoJSON</span>
+                    <span>Dash</span>
+                    <span>Plotly</span>
+                    <span>Geospatial Indexing</span>
+                </div>
+
+                <div class="project-actions">
+                    <a class="button"
+                        href="https://github.com/bmaerder7/Grazioso-Salvare/tree/main/original"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Original Source
+                    </a>
+
+                    <a class="button"
+                        href="https://github.com/bmaerder7/Grazioso-Salvare/tree/main/enhanced"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Enhanced Source
+                    </a>
+                </div>
+            </header>
+
+            <!-- Quantifiable Improvements -->
+            <section>
+                <h2>Enhancement Overview</h2>
+
+                <div class="metric-grid">
+                    <div class="metric-card">
+                        <h3>10,000</h3>
+                        <p>Animal records enhanced with GeoJSON</p>
+                    </div>
+
+                    <div class="metric-card">
+                        <h3>25-100</h3>
+                        <p>Mile geographic search radius</p>
+                    </div>
+
+                    <div class="metric-card">
+                        <h3>2dsphere</h3>
+                        <p>Geospatial database index</p>
+                    </div>
+                </div>
+
+                <div class="enhancement-list">
+                    <h3>Database Transformation</h3>
+                    <p>
+                        Expanded the existing database schema to include
+                        GeoJSON Point objects, converting latitude and
+                        longitude values into a format compatible with
+                        MongoDB geospatial queries.
+                    </p>
+
+                    <h3>Database Optimization</h3>
+                    <p>
+                        Implemented bulk database updates in batches of
+                        500 records and created a 2dsphere index to
+                        support efficient geographic searches.
+                    </p>
+
+                    <h3>Geospatial Search Functionality</h3>
+                    <p>
+                        Introduced location-based searching through ZIP
+                        code conversion and selectable search radii
+                        of 25, 50, or 100 miles.
+                    </p>
+
+                    <h3>Integrated Database Filtering</h3>
+                    <p>
+                        Combined geographic search constraints with
+                        existing rescue-category filters, allowing
+                        users to identify animals that meet both
+                        training and location requirements.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Database Architecture -->
+            <section>
+                <h2>Database Query Architecture</h2>
+
+                <p>
+                    The enhanced application expands the existing
+                    database query process by introducing spatial
+                    constraints without removing the original
+                    rescue-category filtering functionality.
+                </p>
+
+                <div class="architecture-grid">
+
+                    <!-- Original Architecture -->
+                    <div class="architecture-card">
+                        <h3>Original Architecture</h3>
+
+                        <div class="flow-step">
+                            User Selects Rescue Category
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Standard MongoDB Query
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Matching Animal Records
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Dashboard Results
+                        </div>
+                    </div>
+
+                    <!-- Enhanced Architecture -->
+                    <div class="architecture-card enhanced-architecture">
+                        <h3>Enhanced Architecture</h3>
+
+                        <div class="flow-step">
+                            Rescue Category, ZIP Code, and Radius
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Convert ZIP Code to Coordinates
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Indexed Geospatial Query with Rescue Filters
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Geographically Relevant Animal Records
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Dashboard Results
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Interactive Geospatial Demonstration -->
+            <section>
+                <h2>Geospatial Search Demonstration</h2>
+
+                <p>
+                    Select a search radius to visualize how geographic
+                    constraints restrict the records returned by a
+                    database query. Each point represents an example
+                    animal record.
+                </p>
+
+                <div class="geo-demo">
+
+                    <div class="radius-controls">
+                        <button class="radius-button"
+                            data-radius="25">
+                            25 Miles
+                        </button>
+
+                        <button class="radius-button active"
+                            data-radius="50">
+                            50 Miles
+                        </button>
+
+                        <button class="radius-button"
+                            data-radius="100">
+                            100 Miles
+                        </button>
+                    </div>
+
+                    <svg id="geo-map"
+                        viewBox="0 0 600 400"
+                        role="img"
+                        aria-label="Illustrative geographic search radius">
+
+                        <defs>
+                            <pattern id="map-grid"
+                                width="40"
+                                height="40"
+                                patternUnits="userSpaceOnUse">
+
+                                <path
+                                    d="M 40 0 L 0 0 0 40"
+                                    fill="none"
+                                    stroke="#263348"
+                                    stroke-width="1">
+                                </path>
+                            </pattern>
+                        </defs>
+
+                        <rect
+                            width="600"
+                            height="400"
+                            fill="url(#map-grid)">
+                        </rect>
+
+                        <circle
+                            id="search-radius"
+                            cx="300"
+                            cy="200"
+                            r="85"
+                            fill="#60a5fa"
+                            fill-opacity="0.10"
+                            stroke="#60a5fa"
+                            stroke-width="2"
+                            stroke-dasharray="7 5">
+                        </circle>
+
+                        <g id="animal-points"></g>
+
+                        <circle
+                            cx="300"
+                            cy="200"
+                            r="8"
+                            fill="#f1f5f9">
+                        </circle>
+
+                        <circle
+                            cx="300"
+                            cy="200"
+                            r="4"
+                            fill="#0b1120">
+                        </circle>
+
+                        <text
+                            x="300"
+                            y="180"
+                            text-anchor="middle"
+                            fill="#f1f5f9"
+                            font-size="12">
+                            ZIP Code Origin
+                        </text>
+
+                    </svg>
+
+                    <div class="map-legend">
+                        <span>
+                            <i class="legend-dot included"></i>
+                            Within Search Radius
+                        </span>
+
+                        <span>
+                            <i class="legend-dot excluded"></i>
+                            Excluded Records
+                        </span>
+                    </div>
+
+                    <p id="search-results" aria-live="polite"></p>
+
+                    <p class="demo-disclaimer">
+                        Illustrative demonstration using simulated
+                        records. This visualization does not connect
+                        to the original MongoDB database.
+                    </p>
+
+                </div>
+            </section>
+
+            <!-- Technical Implementation -->
+            <section>
+                <h2>Technical Implementation</h2>
+
+                <div class="enhancement-list">
+                    <h3>GeoJSON Data Preparation</h3>
+
+                    <p>
+                        The database preparation script converts
+                        existing geographic coordinates into GeoJSON
+                        Point objects. Records are updated in batches
+                        of 500 to reduce individual database operations.
+                        A 2dsphere index is then created on the
+                        location field.
+                    </p>
+
+                    <a class="source-link"
+                        href="https://github.com/bmaerder7/Grazioso-Salvare/blob/main/enhanced/prepare_geospatial.py"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View prepare_geospatial.py &#8599;
+                    </a>
+
+                    <h3>Geospatial Query Development</h3>
+
+                    <p>
+                        The enhanced database module introduces
+                        search_nearby(), a reusable method that accepts
+                        geographic coordinates, a search radius, and
+                        optional rescue-category filters. The method
+                        converts miles into meters and constructs a
+                        MongoDB geographic query using $near,
+                        $geometry, and $maxDistance.
+                    </p>
+
+                    <a class="source-link"
+                        href="https://github.com/bmaerder7/Grazioso-Salvare/blob/main/enhanced/CRUD_Python_Module.py"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View CRUD_Python_Module.py &#8599;
+                    </a>
+
+                    <h3>Dashboard Integration</h3>
+
+                    <p>
+                        The enhanced dashboard incorporates ZIP code
+                        and radius selections into the existing
+                        filtering interface, expanding the original
+                        application to support geographically
+                        relevant searches.
+                    </p>
+
+                    <a class="source-link"
+                        href="https://github.com/bmaerder7/Grazioso-Salvare/blob/main/enhanced/ProjectTwoDashboard.ipynb"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Enhanced Dashboard Notebook &#8599;
+                    </a>
+                </div>
+            </section>
+
+            <!-- Enhancement Narrative -->
+            <section class="narrative">
+                <h2>Enhancement Narrative</h2>
+
+                <p>
+                    The artifact I have chosen for this category is my CS340 final project, the Grazioso Salvare Dashboard, which I originally developed during my Advanced Programming Concepts course at SNHU. This project is a Python-based web dashboard that utilizes MongoDB to retrieve and display animal shelter records to help identify dogs suitable for different types of search and rescue training. The application originally allowed users to filter through animal records based on water rescue, mountain or wilderness rescue, and disaster or individual tracking. The dashboard also includes an interactive data table, a pie chart displaying animal breeds, and a map showing the geographical location of selected animals.
+                </p>
+
+                <p>
+                    I chose to include this artifact in my ePortfolio because I believe it demonstrates my ability to work with databases while also creating an intuitive interface that allows users to interact with large amounts of data. While the original application was functional, I felt that it was limited in its ability to search for animals based on their geographic location. For my enhancement, I added the ability for users to enter a ZIP code and select a search radius of 25, 50, or 100 miles. In order to accomplish this, I modified the database to include GeoJSON coordinates for all 10,000 animal records and implemented a MongoDB 2dsphere index to make geographic searches more efficient. I also developed additional Python functions to convert ZIP codes into coordinates and return animals that meet both the geographic requirements and the original rescue-category filters. These enhancements showcase my ability to expand the functionality of an existing database application while considering efficiency, organization, and the experience of the end user.
+                </p>
+
+                <p>
+                    I believe that I successfully met the course outcomes I originally planned to demonstrate through this enhancement. One of the main outcomes I wanted to address was my ability to use innovative techniques and computing tools to develop solutions that provide value to users. By incorporating geographic searching into the dashboard, I was able to take an application that originally relied on predefined rescue filters and expand it into something more versatile and useful. I also believe this enhancement demonstrates the outcome of designing and evaluating computing solutions using algorithmic principles and standard computer science practices. The implementation of geographic queries, database indexing, and reusable functions required me to consider how information is stored, retrieved, and processed efficiently. I do not believe I need to make significant changes to my original outcome-coverage plans, although this enhancement also allowed me to demonstrate more problem-solving and database optimization skills than I had originally anticipated.
+                </p>
+
+                <p>
+                    The process of enhancing this artifact taught me quite a bit about working with databases and troubleshooting problems that arise when modifying an existing application. One of the biggest challenges I faced was getting the original dashboard running again, as the MongoDB database was previously hosted through Codio and was no longer accessible in my local development environment. I had to configure a local MongoDB connection, restore the animal shelter dataset, and make modifications to the original Python code before I could even begin implementing the enhancements. Once I had the application running, I learned how to convert geographic coordinates into GeoJSON format, create a geospatial index, and use MongoDB queries to calculate which animals fell within a selected radius. I also encountered issues with the database queries and the dashboard displaying results after the new location fields were added. Working through these problems reminded me of the importance of testing each enhancement individually rather than trying to implement everything at once. I believe this experience improved my understanding of how the front end and back end of an application interact, and strengthened my ability to troubleshoot problems, research solutions, and apply new concepts to a project I had already completed.
+                </p>
+            </section>
+
+            <!-- Project Navigation -->
+            <section class="project-navigation">
+                <a href="investment.html">
+                    &#8592; Previous: Banking Investment Calculator
+                </a>
+
+                <a href="index.html#artifacts">
+                    Back to All Artifacts
+                </a>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Brooks Maerder | Computer Science Portfolio</p>
+            <a href="https://github.com/bmaerder7">GitHub</a>
+        </footer>
+
+        <!-- Interactive Demonstration Script -->
+        <script>
+            const animalLocations = [
+                [65, 45], [120, 85], [175, 55],
+                [230, 120], [305, 55], [365, 95],
+                [425, 45], [480, 125], [550, 70],
+                [85, 190], [145, 245], [210, 180],
+                [265, 175], [330, 225], [380, 175],
+                [450, 210], [535, 250], [75, 335],
+                [170, 325], [240, 290], [320, 350],
+                [410, 310], [495, 355], [560, 325],
+                [350, 145], [285, 245], [315, 165]
+            ];
+
+            const pointGroup = document.getElementById("animal-points");
+            const searchCircle = document.getElementById("search-radius");
+            const results = document.getElementById("search-results");
+            const buttons = document.querySelectorAll(".radius-button");
+
+            function updateRadius(miles) {
+                const displayRadius = miles * 1.7;
+                let matchingRecords = 0;
+
+                searchCircle.setAttribute("r", displayRadius);
+                pointGroup.replaceChildren();
+
+                animalLocations.forEach(([x, y]) => {
+                    const distance = Math.hypot(x - 300, y - 200);
+                    const withinRadius = distance <= displayRadius;
+
+                    const point = document.createElementNS(
+                        "http://www.w3.org/2000/svg",
+                        "circle"
+                    );
+
+                    point.setAttribute("cx", x);
+                    point.setAttribute("cy", y);
+                    point.setAttribute("r", 5);
+                    point.setAttribute(
+                        "fill",
+                        withinRadius ? "#60a5fa" : "#475569"
+                    );
+
+                    if (withinRadius) {
+                        matchingRecords++;
+                    }
+
+                    pointGroup.appendChild(point);
+                });
+
+                results.textContent =
+                    `${matchingRecords} of ${animalLocations.length} ` +
+                    `illustrative records within ${miles} miles`;
+
+                buttons.forEach(button => {
+                    const active =
+                        Number(button.dataset.radius) === miles;
+
+                    button.classList.toggle("active", active);
+                    button.setAttribute("aria-pressed", active);
+                });
+            }
+
+            buttons.forEach(button => {
+                button.addEventListener("click", () => {
+                    updateRadius(Number(button.dataset.radius));
+                });
+            });
+
+            updateRadius(50);
+        </script>
+
+    </body>
+</html>
