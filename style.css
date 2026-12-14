@@ -538,3 +538,131 @@ footer {
         padding: 20px;
     }
 }
+
+/* Geospatial Search Demonstration */
+.geo-demo {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 30px;
+}
+
+.radius-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.radius-button {
+    background: var(--background);
+    color: var(--muted);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 12px 24px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.radius-button:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.radius-button.active {
+    background: var(--accent);
+    color: var(--background);
+    border-color: var(--accent);
+}
+
+#geo-map {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    margin: auto;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.map-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.map-legend span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.legend-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.legend-dot.included {
+    background: var(--accent);
+}
+
+.legend-dot.excluded {
+    background: #475569;
+}
+
+#search-results {
+    color: var(--accent);
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.demo-disclaimer {
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+/* Technical Source Links */
+.source-link {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.source-link:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Geospatial Demonstration */
+@media (max-width: 600px) {
+    .geo-demo {
+        padding: 15px;
+    }
+
+    .radius-controls {
+        gap: 8px;
+    }
+
+    .radius-button {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    .map-legend {
+        gap: 12px;
+    }
+}
