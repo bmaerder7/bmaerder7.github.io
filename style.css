@@ -111,7 +111,8 @@ main {
 }
 
 .button:hover {
-    background: #93c5fd;
+    background: var(--accent-hover);
+    color: var(--background);
     transform: translateY(-2px);
 }
 
@@ -620,7 +621,7 @@ footer {
 }
 
 .legend-dot.excluded {
-    background: #475569;
+    background: #9b9a90;
 }
 
 #search-results {
