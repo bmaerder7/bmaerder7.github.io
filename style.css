@@ -272,7 +272,7 @@ footer {
 }
 
 .artifact-card:hover .artifact-link {
-    color: #93c5fd;
+    color: var(--accent-hover);
 }
 
 /* Project Page Header */
@@ -621,7 +621,7 @@ footer {
 }
 
 .legend-dot.excluded {
-    background: #9b9a90;
+    background: var(--accent-hover);
 }
 
 #search-results {
