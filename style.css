@@ -411,6 +411,14 @@ footer {
     font-size: 14px;
 }
 
+.project-navigation a {
+    color: var(--muted);
+}
+
+.project-navigation a:hover {
+    color: var(--accent);
+}
+
 /* Responsive Project Pages */
 @media (max-width: 850px) {
     .metric-grid {
