@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Banking Investment Calculator | Brooks Maerder</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!-- Navigation -->
+        <nav>
+            <a class="logo" href="index.html">BM.</a>
+
+            <div class="nav-links">
+                <a href="index.html#about">About</a>
+                <a href="index.html#code-review">Code Review</a>
+                <a href="index.html#artifacts">Artifacts</a>
+                <a href="https://github.com/bmaerder7">GitHub</a>
+            </div>
+        </nav>
+
+        <main>
+
+            <!-- Project Introduction -->
+            <header class="project-hero">
+                <a class="back-link" href="index.html#artifacts">
+                    &#8592; Back to Portfolio
+                </a>
+
+                <p class="subtitle">02 / Algorithms and Data Structures</p>
+                <h1>Banking Investment Calculator</h1>
+
+                <p class="project-description">
+                    A C++ console application designed to calculate
+                    projected investment growth and provide users with
+                    comparisons of savings with and without additional
+                    monthly deposits.
+                </p>
+
+                <div class="tech-stack">
+                    <span>C++</span>
+                    <span>Visual Studio</span>
+                    <span>Data Structures</span>
+                    <span>Algorithm Development</span>
+                    <span>Object-Oriented Programming</span>
+                </div>
+
+                <div class="project-actions">
+                    <a class="button"
+                        href="https://github.com/bmaerder7/Banking-Investment-Calculator/tree/main/original"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Original Source
+                    </a>
+
+                    <a class="button"
+                        href="https://github.com/bmaerder7/Banking-Investment-Calculator/tree/main/enhanced"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        View Enhanced Source
+                    </a>
+                </div>
+            </header>
+
+            <!-- Quantifiable Improvements -->
+            <section>
+                <h2>Enhancement Overview</h2>
+
+                <div class="metric-grid">
+                    <div class="metric-card">
+                        <h3>2 &#8594; 1</h3>
+                        <p>Calculation methods</p>
+                    </div>
+
+                    <div class="metric-card">
+                        <h3>2 &#8594; 1</h3>
+                        <p>Output comparison tables</p>
+                    </div>
+
+                    <div class="metric-card">
+                        <h3>Modular</h3>
+                        <p>Calculation and display logic</p>
+                    </div>
+                </div>
+
+                <div class="enhancement-list">
+                    <h3>Algorithm Abstraction</h3>
+                    <p>
+                        Consolidated separate investment calculation
+                        methods into a reusable calculation method
+                        capable of processing investments both with
+                        and without additional monthly deposits.
+                    </p>
+
+                    <h3>Data Storage and Management</h3>
+                    <p>
+                        Implemented storage of calculated investment
+                        results rather than immediately displaying
+                        them, allowing the results to be accessed
+                        and processed independently of the
+                        calculation method.
+                    </p>
+
+                    <h3>Separation of Responsibilities</h3>
+                    <p>
+                        Separated calculation logic from display
+                        functionality, improving code modularity,
+                        maintainability, and opportunities for
+                        future expansion.
+                    </p>
+
+                    <h3>Improved Data Presentation</h3>
+                    <p>
+                        Consolidated two separate investment reports
+                        into a single comparison table, allowing
+                        users to more easily evaluate the effects
+                        of additional monthly deposits.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Application Architecture -->
+            <section>
+                <h2>Application Architecture</h2>
+
+                <p>
+                    The following diagrams illustrate how the
+                    enhancements separated calculation and display
+                    responsibilities while introducing the storage
+                    of calculated results.
+                </p>
+
+                <div class="architecture-grid">
+
+                    <!-- Original Architecture -->
+                    <div class="architecture-card">
+                        <h3>Original Architecture</h3>
+
+                        <div class="flow-step">
+                            User Input
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Separate Calculation Methods
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Direct Console Output
+                        </div>
+                    </div>
+
+                    <!-- Enhanced Architecture -->
+                    <div class="architecture-card enhanced-architecture">
+                        <h3>Enhanced Architecture</h3>
+
+                        <div class="flow-step">
+                            User Input
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Reusable Calculation Method
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Stored Calculation Results
+                        </div>
+
+                        <div class="flow-arrow">&#8595;</div>
+
+                        <div class="flow-step">
+                            Modular Comparison Display
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Visual Comparisons -->
+            <section>
+                <h2>Before and After</h2>
+
+                <div class="comparison-group">
+                    <h3>Investment Report Interface</h3>
+
+                    <p>
+                        The original application displayed two
+                        independent investment reports. The enhanced
+                        application presents projected balances
+                        within a single comparison table, reducing
+                        the amount of information users must navigate
+                        to compare their investment options.
+                    </p>
+
+                    <div class="comparison-grid console-comparison">
+                        <figure class="comparison-card">
+                            <figcaption>Original</figcaption>
+
+                            <img
+                                src="assets/investment/original-banking.png"
+                                alt="Original investment calculator displaying two separate investment reports"
+                                loading="lazy">
+                        </figure>
+
+                        <figure class="comparison-card">
+                            <figcaption>Enhanced</figcaption>
+
+                            <img
+                                src="assets/investment/enhanced-banking.png"
+                                alt="Enhanced investment calculator displaying a combined comparison table"
+                                loading="lazy">
+                        </figure>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enhancement Narrative -->
+            <section class="narrative">
+                <h2>Enhancement Narrative</h2>
+
+                <p>
+                    This artifact is a simple console based program that provides the user with prompts about their savings accounts, and provides comparisons between projected savings with and without monthly deposits. I felt this was a great artifact to include because it was created about two years ago toward the beginning of my journey in the computer science program. This gave me the opportunity to show my growth and learning of coding standards, principles, and improve code efficiency compared to what I created years before.
+                </p>
+
+                <p>
+                    I was able to abstract the calculations and create a modular calculation that I could repurpose for both calculations with and without monthly deposits. I was also able to create a modular display and create a simpler data interface for the user to more easily compare the calculations of their savings accounts. This shows my ability to review older source code, find and target inefficient code and code that could be modularized or abstracted for more efficient use and potential use for other methods if I was to expand the program again.
+                </p>
+
+                <p>
+                    I feel that I met my goals of the enhancement well, creating a system that saved the user calculations to display rather than just directly displaying the results on the screen with no record. I was unable to create a full save system as this would have required a major re-work where users have a linked account to save their data, and I simply did not have enough time to do such a major re-work, but the system created of saving the results for display is a start to what I could do in the future If i were to create that full functionality. With what I was able to accomplish however, as previously discussed, I feel I did a good job of analyzing my existing source code, identify areas of weakness and inefficiencies, and address these bringing my code up to established coding standards.
+                </p>
+            </section>
+
+            <!-- Project Navigation -->
+            <section class="project-navigation">
+                <a href="calendr.html">
+                    &#8592; Previous: Calend-R
+                </a>
+
+                <a href="index.html#artifacts">
+                    All Artifacts
+                </a>
+
+                <a href="grazioso.html">
+                    Next: Grazioso Salvare &#8594;
+                </a>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Brooks Maerder | Computer Science Portfolio</p>
+            <a href="https://github.com/bmaerder7">GitHub</a>
+        </footer>
+
+    </body>
+</html>
