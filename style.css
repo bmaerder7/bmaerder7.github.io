@@ -249,3 +249,26 @@ footer {
     color: #93c5fd;
     text-decoration: underline;
 }
+
+/* Interactive Artifact Cards */
+.artifact-card {
+    display: flex;
+    flex-direction: column;
+    color: var(--text);
+}
+
+.artifact-card p {
+    flex-grow: 1;
+}
+
+.artifact-link {
+    display: block;
+    margin-top: 15px;
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.artifact-card:hover .artifact-link {
+    color: #93c5fd;
+}
