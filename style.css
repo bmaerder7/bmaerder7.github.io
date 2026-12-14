@@ -220,7 +220,7 @@ footer {
 /* Code Review Video */
 .video-container {
     width: 100%;
-    max-width: 900px;
+    max-width: 3000px;
     aspect-ratio: 16 / 9;
     min-height: 200px;
     margin: 30px auto 15px;
